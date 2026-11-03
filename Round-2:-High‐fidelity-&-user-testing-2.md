@@ -17,9 +17,9 @@ This involves fixing:
 - sort icon is confused for filter
 - single date toggle was confusing
 
-<img width="1548" height="840" alt="image" src="https://github.com/user-attachments/assets/81bf234a-b71f-4cf3-8993-044e3b9ab7b9" />
-<img width="1460" height="904" alt="image 1" src="https://github.com/user-attachments/assets/d23a5d7b-bc09-4f48-bcb0-caa03ac34c7b" />
-<img width="1616" height="766" alt="image 2" src="https://github.com/user-attachments/assets/746a91f4-c795-4d50-a78f-ed56660403c8" />
+<img alt="image" src="https://github.com/user-attachments/assets/81bf234a-b71f-4cf3-8993-044e3b9ab7b9" width="50%" />
+<img  alt="image 1" src="https://github.com/user-attachments/assets/d23a5d7b-bc09-4f48-bcb0-caa03ac34c7b" width="50%" />
+<img  alt="image 2" src="https://github.com/user-attachments/assets/746a91f4-c795-4d50-a78f-ed56660403c8" width="50%" />
 
 
 ## ✅Google Form Feedback # 2
@@ -71,14 +71,14 @@ received 7 comments
 
 The main reason that came up for users was not the wireframes themselves but the task was too complex to complete. In the future it would be test to reduce the filter that users need to apply
 
-<img width="660" height="322" alt="image 3" src="https://github.com/user-attachments/assets/cacba473-1c25-4174-ba64-f3ebbe138b38" />
+<img alt="image 3" src="https://github.com/user-attachments/assets/cacba473-1c25-4174-ba64-f3ebbe138b38" width="50%" />
 
 
 ### Multi Edit Rating (~7.5/10)
 
 Received 3 comments. one mentioned they often missed clicked but there was no information on what they missed clicked on. Further investigation will be needed. the rets mentioned bugginess in the porotype.
 
-<img width="662" height="320" alt="image 4" src="https://github.com/user-attachments/assets/e5cc1888-b598-4161-93bb-2e8e6f4e2668" />
+<img  alt="image 4" src="https://github.com/user-attachments/assets/e5cc1888-b598-4161-93bb-2e8e6f4e2668" width="50%" />
 
 ### Side Panel Rating (~8/10)
 
@@ -86,13 +86,13 @@ Received 3 comments.
 
 1 was positive. Another user mentioned how they didn’t notice the side panel at first. the Last comments mentioned they were unsure what was happening with no further clarification. 
 
-<img width="656" height="318" alt="image 5" src="https://github.com/user-attachments/assets/afc4c81e-f425-40d2-94c7-71dac0b323b7" />
+<img alt="image 5" src="https://github.com/user-attachments/assets/afc4c81e-f425-40d2-94c7-71dac0b323b7" width="50%" />
 
 ### Edit Artifact Rating (~8/10)
 
 Received 3 comments, all where positive or neutral. Example, one user mentioned they didn’t interact with it 
 
-<img width="654" height="316" alt="image 6" src="https://github.com/user-attachments/assets/699af6a3-f852-429f-a2ca-4b67ad3f0eb0" />
+<img  alt="image 6" src="https://github.com/user-attachments/assets/699af6a3-f852-429f-a2ca-4b67ad3f0eb0" width="50%" />
 
 ### Log Rating (~7/10)
 
@@ -102,7 +102,7 @@ Received 3 comments of feedback.
 
 the other comment, mentioned a complaint about deadspace. I am making the educated guess that its caused by the prototype animation as well.
 
-<img width="662" height="320" alt="image 7" src="https://github.com/user-attachments/assets/9ffefae7-9e41-4c60-a5ca-83738c180c6a" />
+<img alt="image 7" src="https://github.com/user-attachments/assets/9ffefae7-9e41-4c60-a5ca-83738c180c6a" width="50%" />
 
 #### Jess (8.5/10 on average)
 
