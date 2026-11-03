@@ -55,8 +55,8 @@ Bulk edit was an over all success with 56% off users having no trouble with comp
 
  The 1 on 1 tester revealed a similar result. User #1 clicked on the status tag to change the 2 artifact’s status and clicked on the sort icon. But they also revealed that they knew the tag was not clickable. User #2 hovered over the sort icon but then quickly spotted the filter icon.
 
-<img width="1318" height="526" alt="image" src="https://github.com/user-attachments/assets/5ece1d80-2295-45ce-b0c2-3c6289ef4bf9" />
-<img width="1120" height="442" alt="image 1" src="https://github.com/user-attachments/assets/7e6dfb8b-1d46-44ef-9a43-5503c558ca39" />
+<img alt="image" src="https://github.com/user-attachments/assets/5ece1d80-2295-45ce-b0c2-3c6289ef4bf9" width="50%" />
+<img alt="image 1" src="https://github.com/user-attachments/assets/7e6dfb8b-1d46-44ef-9a43-5503c558ca39" width="50%" />
 
 ### Apply filter (~7.7/10 success)
 
@@ -64,7 +64,7 @@ A majority of users got confused by the filter with a 33% being stuck. 44% compl
 
 1 on 1 users rated on avg 9/10. One clicked on the sort icon. another was confuse with the single date toggle.
 
-<img width="1290" height="1168" alt="image 2" src="https://github.com/user-attachments/assets/7b5328e9-7496-4071-bbf0-b5a567ad3498" />
+<img alt="image 2" src="https://github.com/user-attachments/assets/7b5328e9-7496-4071-bbf0-b5a567ad3498" width="50%" />
 
 
 ### Save filter as preset(~8.8/10 success)
@@ -73,14 +73,14 @@ this task was successfully done by all participants. curiously the task was rate
 
 1 on 1 testing completed the task with ease. They all rated the experience a 10/10 
 
-<img width="1300" height="1202" alt="image 3" src="https://github.com/user-attachments/assets/d8ea08da-e729-44cd-981e-8fba99fb331c" />
+<img alt="image 3" src="https://github.com/user-attachments/assets/d8ea08da-e729-44cd-981e-8fba99fb331c" width="50%"  />
 
 
 ### Rename filter preset (~7.5/10 success)
 
 2/7 of the users completed the task but reported some confusion. a deep look will be needed, to find out why. since the 1 on 1 tester had no confusion. one user did hesitate if they could simply click on the tag to change the name. Despite their hesitation , their action was correct.
 
-<img width="1306" height="1184" alt="image 4" src="https://github.com/user-attachments/assets/0a129eb3-e20f-4d45-bf3e-7b23434acc19" />
+<img  alt="image 4" src="https://github.com/user-attachments/assets/0a129eb3-e20f-4d45-bf3e-7b23434acc19" width="50%" />
 
 
 ### Enter Log (~7.3/10 success)
@@ -89,8 +89,8 @@ A majority of users includign the 1 on 1 testers were bale to compelt the task. 
 
 Another issue was that users clicked on the check box to open the artifact page instead of the name. This was reoccurring during other testing.
 
-<img width="970" height="396" alt="image 5" src="https://github.com/user-attachments/assets/790cfaf3-3c05-4578-b668-346aba92557b" />
-<img width="1354" height="1194" alt="image 6" src="https://github.com/user-attachments/assets/3bb813fb-871d-4e69-9cbd-532f2ffe136a" />
+<img  alt="image 5" src="https://github.com/user-attachments/assets/790cfaf3-3c05-4578-b668-346aba92557b" width="50%" />
+<img  alt="image 6" src="https://github.com/user-attachments/assets/3bb813fb-871d-4e69-9cbd-532f2ffe136a" width="50%" />
 
 
 ### Edit material (~7.6/10 success)
@@ -99,14 +99,14 @@ A majority of users  including  the 1 on 1 users were able to complete the task.
 
 one user suggested something interesting. to write “Search material to add to the list” type of message and i agree to this change.
 
-<img width="1294" height="1186" alt="image 7" src="https://github.com/user-attachments/assets/feddc78f-6689-4e48-ae06-4a8abd13ef9d" />
+<img alt="image 7" src="https://github.com/user-attachments/assets/feddc78f-6689-4e48-ae06-4a8abd13ef9d" width="50%" />
 
 
 ### Edit Log (~7.6/10 success)
 
 including the 1 on 1 users, only 2 users had some confusing editing the log. 55% of users were able to complete the task with no issue, but the rating are quite different. Further testign would be needed to figure out why. 
 
-<img width="1294" height="1198" alt="image 8" src="https://github.com/user-attachments/assets/b8a69ba7-b460-4595-9498-1236e9ff4181" />
+<img  alt="image 8" src="https://github.com/user-attachments/assets/b8a69ba7-b460-4595-9498-1236e9ff4181" width="50%" />
 
 
 ### Conclusion
