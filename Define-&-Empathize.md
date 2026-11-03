@@ -77,7 +77,7 @@ The reasoning behind these design pillars is  for the following. Tables view wil
 
 ## ✅ Persona
 
-<img width="826" height="1198" alt="image 9" src="https://github.com/user-attachments/assets/0c59a527-ec08-411c-bc2f-26851024e165" />
+<img  alt="image 9" src="https://github.com/user-attachments/assets/0c59a527-ec08-411c-bc2f-26851024e165" width="50%" />
 
 
 ## ✅ User flows
@@ -89,14 +89,14 @@ The reasoning behind these design pillars is  for the following. Tables view wil
 
 ### Export and bulk edit
 
-<img  alt="image 11" src="https://github.com/user-attachments/assets/41fe0bde-6177-4af6-a297-490ff7f29a9e"width="50%"  />
+<img  alt="image 11" src="https://github.com/user-attachments/assets/41fe0bde-6177-4af6-a297-490ff7f29a9e" width="50%"  />
 
 
 ### Preset
 
-<img  alt="image 12" src="https://github.com/user-attachments/assets/28494aa1-002a-482d-8a9e-eac7534ab02e"width="50%"  />
+<img  alt="image 12" src="https://github.com/user-attachments/assets/28494aa1-002a-482d-8a9e-eac7534ab02e" width="50%"  />
 
 
 ### Filter
-<img  alt="image 13" src="https://github.com/user-attachments/assets/825d984e-df1a-4ae0-a2a6-5dc7f9848ed7"width="50%"  />
+<img  alt="image 13" src="https://github.com/user-attachments/assets/825d984e-df1a-4ae0-a2a6-5dc7f9848ed7" width="50%"  />
 
