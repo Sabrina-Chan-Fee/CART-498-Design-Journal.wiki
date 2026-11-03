@@ -65,15 +65,15 @@ The reasoning behind these design pillars is  for the following. Tables view wil
 
 ### Slides
 
-<img width="2074" height="1234" alt="image" src="https://github.com/user-attachments/assets/217ad9a6-8427-4bb7-9210-720fd000ad73" />
-<img width="1780" height="1218" alt="image 1" src="https://github.com/user-attachments/assets/a45775bd-6fd2-42d2-bd41-18dec962d7b3" />
-<img width="2278" height="1250" alt="image 2" src="https://github.com/user-attachments/assets/105b42c7-cf0e-4dbd-92b8-1552345dc97b" />
-<img width="2294" height="1250" alt="image 3" src="https://github.com/user-attachments/assets/9e693d0e-3447-4ec3-b063-ab07a5f608df" />
-<img width="2270" height="1238" alt="image 4" src="https://github.com/user-attachments/assets/bce8a76a-7c3e-4ef5-ad33-1919569ed694" />
-<img width="2266" height="1242" alt="image 5" src="https://github.com/user-attachments/assets/36d5945d-11b2-42c6-9af6-f68d2bef74ee" />
-<img width="2260" height="1252" alt="image 6" src="https://github.com/user-attachments/assets/fb1a6411-5df2-434d-b795-ca7764083987" />
-<img width="2314" height="1264" alt="image 7" src="https://github.com/user-attachments/assets/0dde92e2-f7d1-4339-b376-ddc68784cc49" />
-<img width="2526" height="1180" alt="image 8" src="https://github.com/user-attachments/assets/e88e8c8a-d338-4426-8b13-26d2b1bc8459" />
+<img  alt="image" src="https://github.com/user-attachments/assets/217ad9a6-8427-4bb7-9210-720fd000ad73" width="50%" />
+<img  alt="image 1" src="https://github.com/user-attachments/assets/a45775bd-6fd2-42d2-bd41-18dec962d7b3" width="50%" />
+<img  alt="image 2" src="https://github.com/user-attachments/assets/105b42c7-cf0e-4dbd-92b8-1552345dc97b"width="50%"  />
+<img  alt="image 3" src="https://github.com/user-attachments/assets/9e693d0e-3447-4ec3-b063-ab07a5f608df" width="50%" />
+<img  alt="image 4" src="https://github.com/user-attachments/assets/bce8a76a-7c3e-4ef5-ad33-1919569ed694" width="50%" />
+<img  alt="image 5" src="https://github.com/user-attachments/assets/36d5945d-11b2-42c6-9af6-f68d2bef74ee" width="50%" />
+<img alt="image 6" src="https://github.com/user-attachments/assets/fb1a6411-5df2-434d-b795-ca7764083987" width="50%" />
+<img alt="image 7" src="https://github.com/user-attachments/assets/0dde92e2-f7d1-4339-b376-ddc68784cc49" width="50%" />
+<img alt="image 8" src="https://github.com/user-attachments/assets/e88e8c8a-d338-4426-8b13-26d2b1bc8459" width="50%" />
 
 ## ✅ Persona
 
@@ -84,19 +84,19 @@ The reasoning behind these design pillars is  for the following. Tables view wil
 
 ### Artifact Preview and edit
 
-<img width="1030" height="454" alt="image 10" src="https://github.com/user-attachments/assets/75cbf32b-4c9f-44ec-8a3e-1e560f835d88" />
+<img  alt="image 10" src="https://github.com/user-attachments/assets/75cbf32b-4c9f-44ec-8a3e-1e560f835d88" width="50%"  />
 
 
 ### Export and bulk edit
 
-<img width="1372" height="324" alt="image 11" src="https://github.com/user-attachments/assets/41fe0bde-6177-4af6-a297-490ff7f29a9e" />
+<img  alt="image 11" src="https://github.com/user-attachments/assets/41fe0bde-6177-4af6-a297-490ff7f29a9e"width="50%"  />
 
 
 ### Preset
 
-<img width="1594" height="568" alt="image 12" src="https://github.com/user-attachments/assets/28494aa1-002a-482d-8a9e-eac7534ab02e" />
+<img  alt="image 12" src="https://github.com/user-attachments/assets/28494aa1-002a-482d-8a9e-eac7534ab02e"width="50%"  />
 
 
 ### Filter
-<img width="1508" height="706" alt="image 13" src="https://github.com/user-attachments/assets/825d984e-df1a-4ae0-a2a6-5dc7f9848ed7" />
+<img  alt="image 13" src="https://github.com/user-attachments/assets/825d984e-df1a-4ae0-a2a6-5dc7f9848ed7"width="50%"  />
 
