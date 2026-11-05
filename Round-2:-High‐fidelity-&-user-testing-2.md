@@ -104,7 +104,7 @@ the other comment, mentioned a complaint about deadspace. I am making the educat
 
 <img alt="image 7" src="https://github.com/user-attachments/assets/9ffefae7-9e41-4c60-a5ca-83738c180c6a" width="50%" />
 
-#### Jess (8.5/10 on average)
+### Jess (8.5/10 on average)
 
 - a bit hard to find the filter but after it was easy
 - maybe add and “+add and end date”
@@ -113,3 +113,6 @@ the other comment, mentioned a complaint about deadspace. I am making the educat
 - mention what time the Ai genrated the log
 - “show how many rows are beign dowloaded coz i though it would download the whole table”
 - have a select all for the collum in the download and a deselect all
+
+###Conclusion
+In conclusion, there is some issue with the prototype that seems to effect the usability testing. This was noticed in the Log and multi edit comments, where a lot of people mentioned the bugginess of the porotype. I believe the issue lies with the prototype links with the checkboxes, and the log components.  In addition, some changes will be made to the filter task. A big majority of comment explain their score was tied to their experience with the task goals which too away the focus to the actual usability testing.
