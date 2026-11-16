@@ -12,13 +12,14 @@ Main changes to components and details that come from feedback include:
 
 For the A/B testing, I will be keeping the guided tour the same but changing the navigation between the table and the overview screen and adding more contrast (dark translucent bg) to the tour guide. 
 
-![image.png](image.png)
+<img alt="image 1" src="https://github.com/user-attachments/assets/431d48a9-be2c-4060-8d10-35b7fe3bf738" width="50%" />
+<img  alt="image" src="https://github.com/user-attachments/assets/98de10e7-e414-4bcb-a7fa-fa3d12a6c758" width="50%"/>
 
-![image.png](image%201.png)
 
 ## New Features
 
-![image.png](image%202.png)
+<img  alt="image 2" src="https://github.com/user-attachments/assets/a450ee9b-beee-4919-a2e1-d6cc369f1ea2"width="50%" />
+
 
 ### Navigate bar
 
@@ -33,8 +34,8 @@ For the A/B testing, I will be keeping the guided tour the same but changing the
 In conclusion, because the main table is dense with information, I wanted to save space with the vertical or horizontal nav bar. The toggle idea was abandoned because toggle are not conventional for this context. The expand to a full window idea was abandoned on the ides that the table is a view that's often used there for should have an easier path to access it.
 
 The vertical nav bar purposely doesn’t expand but rather show the tab title on hover. The idea behind this decision was to save as much space for the dense table
+<img  alt="image 3" src="https://github.com/user-attachments/assets/c3885d38-007b-4ed9-96e7-6f4468e1cc3c" width="50%"/>
 
-![image.png](image%203.png)
 
 ### Dashboard
 
@@ -60,7 +61,7 @@ I also believe the dashboard should be filterable so that users can digest the i
 - As a user I want to be able to see what artifact are assigned to me at a quick glance
 - As a user I want to be able to see how many of my tickets are urgent (high) , medium and low priority (low status)
 
-![image.png](image%204.png)
+<img  alt="image 4" src="https://github.com/user-attachments/assets/18ebb7f6-eca4-4ff0-8b9f-5b9e9d64a5c3"width="50%" />
 
 ### Guide tour
 
@@ -82,8 +83,8 @@ https://www.nngroup.com/articles/onboarding-tutorials/
     1. **Make it easy to dismiss (and recall) the help content**
     2. **Use [progressive disclosure](https://www.nngroup.com/videos/progressive-disclosure/) in the help content.** Make the existence of the contextual help visible, but do not overwhelm the user with detail until they ask for it.
         
-        ![image.png](image%205.png)
-        
+       
+<img  alt="image 5" src="https://github.com/user-attachments/assets/69e53002-e83e-470b-8159-470d0ef10e39"width="50%" />
 
 #### Conclusion
 
