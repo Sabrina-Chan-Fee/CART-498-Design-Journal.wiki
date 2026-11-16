@@ -18,7 +18,7 @@ For the A/B testing, I will be keeping the guided tour the same but changing the
 
 ## New Features
 
-<img  alt="image 2" src="https://github.com/user-attachments/assets/a450ee9b-beee-4919-a2e1-d6cc369f1ea2"width="50%" />
+<img  alt="image 2" src="https://github.com/user-attachments/assets/a450ee9b-beee-4919-a2e1-d6cc369f1ea2" width="50%" />
 
 
 ### Navigate bar
@@ -61,7 +61,7 @@ I also believe the dashboard should be filterable so that users can digest the i
 - As a user I want to be able to see what artifact are assigned to me at a quick glance
 - As a user I want to be able to see how many of my tickets are urgent (high) , medium and low priority (low status)
 
-<img  alt="image 4" src="https://github.com/user-attachments/assets/18ebb7f6-eca4-4ff0-8b9f-5b9e9d64a5c3"width="50%" />
+<img  alt="image 4" src="https://github.com/user-attachments/assets/18ebb7f6-eca4-4ff0-8b9f-5b9e9d64a5c3" width="50%" />
 
 ### Guide tour
 
@@ -84,7 +84,7 @@ https://www.nngroup.com/articles/onboarding-tutorials/
     2. **Use [progressive disclosure](https://www.nngroup.com/videos/progressive-disclosure/) in the help content.** Make the existence of the contextual help visible, but do not overwhelm the user with detail until they ask for it.
         
        
-<img  alt="image 5" src="https://github.com/user-attachments/assets/69e53002-e83e-470b-8159-470d0ef10e39"width="50%" />
+<img  alt="image 5" src="https://github.com/user-attachments/assets/69e53002-e83e-470b-8159-470d0ef10e39" width="50%" />
 
 #### Conclusion
 
