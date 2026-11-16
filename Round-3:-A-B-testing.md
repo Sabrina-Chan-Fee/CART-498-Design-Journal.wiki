@@ -33,7 +33,8 @@ For the A/B testing, I will be keeping the guided tour the same but changing the
 
 In conclusion, because the main table is dense with information, I wanted to save space with the vertical or horizontal nav bar. The toggle idea was abandoned because toggle are not conventional for this context. The expand to a full window idea was abandoned on the ides that the table is a view that's often used there for should have an easier path to access it.
 
-The vertical nav bar purposely doesn’t expand but rather show the tab title on hover. The idea behind this decision was to save as much space for the dense table
+The vertical nav bar purposely doesn’t expand but rather show the tab title on hover. The idea behind this decision was to save as much space for the dense table.
+
 <img  alt="image 3" src="https://github.com/user-attachments/assets/c3885d38-007b-4ed9-96e7-6f4468e1cc3c" width="50%"/>
 
 
