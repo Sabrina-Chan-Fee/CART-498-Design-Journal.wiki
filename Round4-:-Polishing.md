@@ -3,6 +3,7 @@
 # Final round: Polishing
 
 ## User Feedback Results
+The results for form the A/B testing came back overwhelmingly positive, only small changes where where needed for the wireframes based on the feedback. Since there was no clear preference between version A and B, extra research was conducted to make a conclusion on what design to keep (i.e nav bar).
 
 ### Sample
 
@@ -89,7 +90,7 @@ A majority of user found the logs easy for both version
 
 The over all ratings for the user testing is overly positive for all questions. A surprising result was that users did not find the pop ups frustrating. there seems to be no discrepancy between version A and B, both performed well. 
 
-### Final design
+## Final design
 
 #### Horizontal vs Vertical nav bar
 
